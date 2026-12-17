@@ -1,0 +1,146 @@
+Name                    | Phone
+------------------------|-------------
+1001                    | 8585965341
+1103                    | 7425866771
+ADESH SHARMA SHARMA     | 9810949609
+Aadi Bhai               | 9289422718
+Aadi......              | 8506831856
+Adesh Chacha            | 8076265027
+Ajay                    | 9310428282
+Ajeet Jija Ji           | 9871759402
+Akash Chacha            | 9599033619
+Akash Chacha            | 9899160894
+Aman Jiju               | 9871368691
+Amit Chacha             | 9368893300
+Amit Sir Psb            | 8447789216
+Arun Chacha             | 8936947898
+Ashish Sir              | 7210833392
+Babita Mosi             | 9818591201
+Bde Bhai                | 8535060172
+Bdi Mami                | 8439474850
+Bhabhi Ji               | 8810304166
+Bhagat Ji Baroda        | 9389115346
+Bharti Didi             | 7895748721
+Bharti Didi 2           | 9520659332
+Bhupinder Sir Psb       | 8860671385
+Bua Ji                  | 8368906533
+Cake Wala               | 9911940700
+Chacha Ji               | 8130553100
+Chanchal Didi           | 7982209324
+Chanchal Didi           | 9582896862
+Chanchal Didi 2         | 8882887738
+Charu Didi              | 7011767275
+Chatan Sir Z/O          | 7830219222
+Chirag                  | 8796832435
+Deepak Bhai             | 8851780087
+Deepak Bhaiya           | 9871925325
+Deewan Mama             | 9540417725
+Dev                     | 9389759032
+Dharamveer Uncle Auto   | 7683013743
+Digital                 | 9210934764
+Dr.Ashu Goel            | 9810034128
+Ekta Bua                | 8851618688
+Father Sahab            | 8130243427
+Fufa Ji                 | 9654667625
+Geeta Aunty             | 8826416426
+Golu                    | 7210025608
+Isha                    | 9907640758
+Ishika                  | 9582486588
+Ishu                    | 8383018285
+Jansava                 | 9990989320
+JioCare Chat Support    | 7000770007
+Jony Chacha             | 8076342014
+Kalu                    | 8373991460
+Kalu 2                  | 9643850641
+Kalu Bhai               | 9315386793
+Kanchan Didi            | 8860017548
+Karan                   | 8447082622
+Kavita                  | 8826397154
+Kavita Mom              | 9718867119
+Kishu Bua               | 7827276311
+Kotak Mahindra          | 18602662666
+Krishna                 | 8882426514
+Kumkum                  | 8920804521
+Kumkum2                 | 9711188958
+Laxmi                   | 8859074376
+Mahi                    | 8376879775
+Manju Tai Jii           | 9315564174
+Master uncle            | 8527638478
+Mata Shree              | 9217756609
+Meesho                  | 9354205921
+Meeti Wala              | 8920806077
+Milan Chacha            | 7060317282
+Mohit Bhai              | 6397972446
+Mosa Ji                 | 9997658307
+Mummy                   | 9717486048
+Munnu Mama              | 7895356521
+Muthoot Finance         | 18002039039
+Nakul Mama              | 8650895686
+Nanak Mama              | 9958604521
+Nandu                   | 7042696350
+Nani                    | 8750068936
+Neetu Mami              | 9205835735
+Nihal Bhai              | 8929041768
+Nihal Bhai              | 8750312872
+Nihal Bhaiya            | 8810595607
+Nikki Didi              | 6230488268
+Nisha Bhabhi            | 9718213083
+Nitin Bhai              | 9690280261
+Pahlwan                 | 9205420351
+Palak                   | 8810387580
+Pankaj                  | 8287949815
+Papa                    | 8377075641
+Pardeep Bhaiya          | 7290908609
+Photo Copy              | 8448171805
+Pinky Didi              | 8445993491
+Pnb                     | 8882320559
+Praveena                | 9315078957
+Preeti                  | 8447123328
+Print                   | 8826478956
+Priyanka                | 7669697879
+Priyanshi               | 8860959550
+Rahul Bangari           | 7058028725
+Rahul Mama              | 9568486033
+Rajendra Uncle          | 8266857535
+Rajni Chachi            | 8882535235
+Raju Chacha             | 8586021036
+Ravinder Kumar          | 9211655564
+Rekha Mosi              | 9639884731
+Rinki Mosi              | 8375003553
+Rinki Mosi (Kaniya)     | 8527954525
+Rishu                   | 8091172958
+Rohit Bhai              | 9999506883
+Rohit Sharma            | 9810801972
+Runjhun                 | 8595502179
+Sahil Bro               | 8126981272
+Sahil Chindaliya        | 9560963844
+Saloni                  | 9717706391
+Sanjay                  | 7428970909
+Sanjay Das Sir          | 9911177566
+Satish Sir              | 8010980764
+Seema                   | 9289487742
+Shalini                 | 9355298934
+Sharad                  | 8527072413
+Shiva Bhaiya            | 8745088695
+Shreya (Veda Institute) | 7678416988
+Sourabh Bhai            | 7217834619
+Sudesh Psb              | 9971369472
+Sumit Bhai              | 7011557609
+Sumru                   | 09897572931
+Sunny Jija Ji           | 9368891531
+Swati Didi              | 7302517089
+Tailor                  | 9599407194
+Tamanna Didi            | 9654065440
+Tapasya                 | 7835932145
+Tarun                   | 8287154563
+Tarushi                 | 8448118583
+Tent Wala               | 9654291267
+Titu Chacha             | 9717667907
+Tractor                 | 9818619249
+Ujjwal Bhai             | 9310151820
+Vannu                   | 8920724835
+Varsha Bhabhi           | 9762082980
+Vijay                   | 7985832781
+Vinod Fufa Ji           | 7210201841
+Vinod Uncle Auto        | 7065538525
+Vk                      | 844171805
